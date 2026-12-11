@@ -1,6 +1,6 @@
 {
- "acts_in_force": 4784,
- "acts_total": 13755,
+ "acts_in_force": 4802,
+ "acts_total": 13773,
  "by_year": [
   {
    "acts": 17,
@@ -503,13 +503,13 @@
    "year": 2025
   },
   {
-   "acts": 105,
+   "acts": 123,
    "year": 2026
   }
  ],
- "fetched": "2026-11-27",
- "instruments_in_force": 24113,
+ "fetched": "2026-12-11",
+ "instruments_in_force": 24175,
  "source": "https://api.prod.legislation.gov.au/v1/titles",
  "source_name": "Federal Register of Legislation (legislation.gov.au) OData API",
- "titles_total": 108861
+ "titles_total": 109008
 }
