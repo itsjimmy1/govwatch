@@ -507,9 +507,9 @@
    "year": 2026
   }
  ],
- "fetched": "2026-12-17",
- "instruments_in_force": 24203,
+ "fetched": "2026-12-18",
+ "instruments_in_force": 24207,
  "source": "https://api.prod.legislation.gov.au/v1/titles",
  "source_name": "Federal Register of Legislation (legislation.gov.au) OData API",
- "titles_total": 109042
+ "titles_total": 109046
 }
